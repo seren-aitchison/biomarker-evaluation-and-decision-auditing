@@ -1,5 +1,7 @@
 # Biomarker Evaluation & Decision Auditing in R
 
+[![Reproduce pipeline](https://github.com/seren-aitchison/biomarker-evaluation-and-decision-auditing/actions/workflows/reproduce.yml/badge.svg)](https://github.com/seren-aitchison/biomarker-evaluation-and-decision-auditing/actions/workflows/reproduce.yml)
+
 Reproducible R pipeline auditing **biomarker discrimination (`ROC-AUC`)**, **probability calibration (`Brier score` and risk deciles)**, and **decision-threshold trade-offs (`sensitivity`, `specificity`, `precision`, and `net benefit`)**.
 
 ## Scientific Focus & Key Takeaways
